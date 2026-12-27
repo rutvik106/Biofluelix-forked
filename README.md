@@ -80,7 +80,9 @@ Reveal/stagger animations attach to elements with `.reveal` / `.reveal-stagger` 
 The production build is a static SPA in `dist/`. Deploy to any static host (Vercel, Netlify, Cloudflare Pages, S3 + CloudFront).
 
 **SPA fallback:** configure the host to serve `index.html` for unmatched paths so deep links like `/products` resolve client-side.
-- Vercel/Netlify: works out of the box for Vite projects
+- AWS Amplify Gen 3: set by `spa_fallback` in `amplify.jsonc`
+- Netlify: add a `_redirects` file with `/* /index.html 200`
+- Vercel: add a rewrite to `/index.html` in `vercel.json`
 - Cloudflare Pages: add `_redirects` with `/* /index.html 200`
 - Nginx: `try_files $uri $uri/ /index.html;`
 

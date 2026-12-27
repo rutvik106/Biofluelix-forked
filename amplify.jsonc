@@ -1,0 +1,11 @@
+{
+  // AWS Amplify Gen 3 build settings.
+  "name": "biofuelix",
+  "deploy": {
+    "install": "npm ci",
+    "build": "npm run build",
+    "output_directory": "dist"
+  },
+  // Serve the app for direct visits to /about, /products, /why and /contact.
+  "spa_fallback": "/index.html"
+}

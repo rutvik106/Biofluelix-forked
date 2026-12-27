@@ -1,7 +1,7 @@
 import { useEffect } from "react";
 import { useLocation } from "react-router-dom";
 
-const SITE_URL = "https://biofuelix.com";
+const SITE_URL = "https://www.biofuelix.com";
 const SITE_NAME = "Biofuelix Solutions";
 const DEFAULT_IMAGE = `${SITE_URL}/assets/biofuelix-logo.jpeg`;
 
